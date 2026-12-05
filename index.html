@@ -165,36 +165,6 @@
     .play svg { width: 14px; height: 14px; }
     .ghost { font-size: 13px; color: var(--muted); text-decoration: none; border-bottom: 1px dotted var(--line); }
     .ghost:hover { color: var(--text); }
-    .soon { border-style: dashed; justify-content: center; align-items: center; text-align: center; min-height: 260px; color: var(--muted); background: transparent; }
-    .soon:hover { transform: none; box-shadow: none; }
-    .soon .big { font-family: Rajdhani, sans-serif; font-size: 40px; font-weight: 700; color: var(--line); line-height: 1; }
-    .soon h3 { font-size: 20px; margin-top: 8px; }
-
-    /* ------------------------------------------------ la banque : bouton doré façon casino */
-    .bank { grid-column: 1 / -1; position: relative; display: block; text-decoration: none; color: #2a1a05; border-radius: var(--radius); padding: 14px; overflow: hidden; border: 0;
-      background: #2a1206 radial-gradient(circle, #fff6c0 0 2.5px, rgba(255,214,90,.55) 3.5px, transparent 4.5px) 0 0 / 22px 22px; animation: bank-chase 1s steps(2) infinite; box-shadow: 0 0 0 1px #6a3f0b, 0 0 40px rgba(255,208,64,0.25), 0 20px 50px rgba(0,0,0,0.6); }
-    .bank:hover { transform: translateY(-4px); box-shadow: 0 0 0 1px #9a6410, 0 0 60px rgba(255,208,64,0.45), 0 26px 60px rgba(0,0,0,0.7); }
-    @keyframes bank-chase { to { background-position: 22px 0; } }
-    .bank-inner { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 22px; flex-wrap: wrap; padding: 26px 32px; border-radius: 10px;
-      background: linear-gradient(180deg, #fff3b8 0%, #f6d365 22%, #e0a82e 50%, #b8860b 78%, #f3cf5a 100%); box-shadow: inset 0 2px 0 #fff9dc, inset 0 -3px 0 #7a4e0a, 0 3px 0 #5a3607, 0 8px 18px rgba(0,0,0,0.5); overflow: hidden; }
-    .bank-inner::before { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.7) 48%, transparent 58%); transform: translateX(-130%); animation: bank-sheen 3.4s ease-in-out infinite; pointer-events: none; }
-    @keyframes bank-sheen { 40%, 100% { transform: translateX(130%); } }
-    .bank-text { position: relative; }
-    .bank-kicker { font-family: Rajdhani, sans-serif; font-weight: 700; letter-spacing: 4px; font-size: 13px; color: #6a3f0b; }
-    .bank-title { font-family: Rajdhani, sans-serif; font-weight: 700; font-size: clamp(30px, 5vw, 54px); line-height: 1; letter-spacing: 3px; text-transform: uppercase; margin: 2px 0 6px; color: #3a2208; text-shadow: 0 1px 0 #fff3b8, 0 3px 0 #9a6410, 0 6px 14px rgba(0,0,0,0.35); }
-    .bank-desc { font-size: 15px; color: #4a2e0c; font-weight: 500; max-width: 560px; }
-    .bank-coins { position: relative; display: flex; gap: 6px; font-size: clamp(34px, 5vw, 56px); filter: drop-shadow(0 6px 10px rgba(0,0,0,0.4)); }
-    .bank-coins span { animation: bank-bounce 1.6s ease-in-out infinite; } .bank-coins span:nth-child(2) { animation-delay: .2s; } .bank-coins span:nth-child(3) { animation-delay: .4s; }
-    @keyframes bank-bounce { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
-    .bank-cta { position: relative; font-family: Rajdhani, sans-serif; font-weight: 700; font-size: 18px; letter-spacing: 2px; text-transform: uppercase; padding: 12px 22px; border-radius: 10px; background: #2a1206; color: #ffd040; box-shadow: 0 0 0 2px #ffd040, 0 0 24px rgba(255,208,64,0.5), inset 0 1px 0 rgba(255,255,255,0.15); white-space: nowrap; }
-    @media (prefers-reduced-motion: reduce) { .bank, .bank-inner::before, .bank-coins span { animation: none; } }
-
-    /* ------------------------------------------------ à propos */
-    .about { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-    .about div { background: var(--bg2); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; }
-    .about h4 { margin: 0 0 6px; font-family: Rajdhani, sans-serif; font-size: 18px; letter-spacing: 1px; text-transform: uppercase; color: var(--blue); }
-    .about p { margin: 0; color: var(--muted); font-size: 14px; }
-
     footer { border-top: 1px solid var(--line); padding: 26px 0 40px; color: var(--muted); font-size: 13px; }
     footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
 
@@ -215,7 +185,7 @@
         <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#161c27" stroke="#27303f"/><path d="M8 21 L12 10 L16 15 L19 9 L24 21 Z" fill="#39ff14"/></svg>
         Les jeux de Matthieu
       </a>
-      <nav><a href="#jeux">Jeux</a><a href="families/">Familles</a><a href="#apropos">À propos</a></nav>
+      <nav><a href="#jeux">Jeux</a></nav>
     </div>
   </header>
 
@@ -233,17 +203,6 @@
     </div>
   </section>
 
-  <section id="apropos">
-    <div class="wrap">
-      <div class="section-title"><h2>À propos</h2></div>
-      <div class="about">
-        <div><h4>Fait maison</h4><p>Chaque jeu est codé à la main en JavaScript et HTML5, avec un canvas pour l'affichage. Pas de moteur du commerce, pas de gros téléchargement.</p></div>
-        <div><h4>Vos sauvegardes</h4><p>Les parties, l'aventure et les options sont gardées dans votre navigateur (stockage local). Rien n'est envoyé sur un serveur.</p></div>
-        <div><h4>La famille</h4><p>Les personnages des jeux, c'est la famille ! <a href="families/">Ajouter ou retirer des personnages</a> · <a href="families/member.html">Fiches des membres</a></p></div>
-        <div><h4>En évolution</h4><p>Les jeux s'améliorent régulièrement et d'autres s'ajouteront à cette page. Revenez de temps en temps.</p></div>
-      </div>
-    </div>
-  </section>
   <footer>
     <div class="wrap"><span>© <span id="year"></span> Matthieu Boisjoli · Les jeux de Matthieu</span><span>Hébergé sur GitHub Pages</span></div>
   </footer>
@@ -305,14 +264,7 @@
     ];
     const el = document.getElementById('games');
     const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-    el.innerHTML = `
-      <a class="bank" href="banque/" aria-label="La Banque : tout l'or gagné dans les jeux">
-        <div class="bank-inner">
-          <div class="bank-coins" aria-hidden="true"><span>🪙</span><span>💰</span><span>🪙</span></div>
-          <div class="bank-text"><div class="bank-kicker">★ NOUVEAU ★ COFFRE-FORT DE LA FAMILLE</div><div class="bank-title">La Banque</div><div class="bank-desc">Tout l'or gagné dans les jeux, réuni dans un grand coffre-fort. Choisis ton personnage, tourne la roue, ouvre la porte… et regarde tes pièces s'empiler jusqu'au million.</div></div>
-          <span class="bank-cta">Ouvrir le coffre →</span>
-        </div>
-      </a>` + GAMES.map(g => `
+    el.innerHTML = GAMES.map(g => `
       <article class="game ${g.locked ? 'locked' : ''}">
         <a class="cover" ${g.locked ? 'aria-disabled="true"' : `href="${g.path}"`} aria-label="${g.locked ? 'Bientôt disponible : ' : 'Jouer à '}${esc(g.title)}">${g.locked ? '<span class="game-lock" aria-hidden="true">🔒</span>' : ''}
           <span class="badge ${g.badgeClass || ''}">${esc(g.badge)}</span>
@@ -326,8 +278,7 @@
             <a class="ghost" href="${g.path}" target="_blank" rel="noopener">Ouvrir dans un nouvel onglet</a>`}
           </div>
         </div>
-      </article>`).join('') + `
-      <article class="game soon"><div class="body"><div class="big">+</div><h3>Prochain jeu</h3><p>D'autres jeux arriveront ici.</p></div></article>`;
+      </article>`).join('');
     document.getElementById('year').textContent = new Date().getFullYear();
 
     // ------------------------------------------------ le grand carrousel : les cinq derniers jeux, un à la fois

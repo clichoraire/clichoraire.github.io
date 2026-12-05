@@ -112,6 +112,20 @@ PY
   echo "  → $API"
 else echo "  (aucun relais : les âmes resteront muettes en ligne)"; fi
 
+# Les copies de développement peuvent encore contenir l’ancien client de l’atelier.
+python3 - <<'PUBLIC_GAMES'
+from pathlib import Path
+
+for game in ("ballon-chasseur", "hockey-boisjoli", "ko-en-famille", "snow-kids"):
+    directory = Path(game)
+    index = directory / "index.html"
+    html = index.read_text()
+    tag = '<script src="js/family-online.js"></script>'
+    if tag in html:
+        index.write_text(html.replace(tag + "\n", "").replace(tag, ""))
+    (directory / "js" / "family-online.js").unlink(missing_ok=True)
+PUBLIC_GAMES
+
 if [ "${GAME_PREPARE_ONLY:-0}" = 1 ]; then echo "✔ Préparation vérifiée, aucune publication."; exit 0; fi
 
 echo "▸ Commit et envoi"

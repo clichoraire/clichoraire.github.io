@@ -22,6 +22,6 @@ git -C "$BUILD" config --worktree core.sparseCheckout false
 git -C "$BUILD" config --worktree core.sparseCheckoutCone false
 git -C "$BUILD" read-tree --reset -u HEAD
 # Preserve current edits to the site while excluding the local source shortcut.
-rsync -a --exclude .git --exclude .DS_Store --exclude snow-kids "$SITE/" "$BUILD/"
+rsync -a --exclude .git --exclude .DS_Store --exclude snow-kids --exclude '/banque/' --exclude '/families/' --exclude '/family-service/' --exclude '/render.yaml' "$SITE/" "$BUILD/"
 if [ "${1:-}" = "--prepare-only" ]; then export GAME_PREPARE_ONLY=1; shift; fi
 GAME_PUBLISH_BRANCH="$GAME_PUBLISH_BRANCH" GAME_PROJECTS_ROOT="$GAME_PROJECTS_ROOT" bash "$BUILD/deploy-build.sh" "$@"

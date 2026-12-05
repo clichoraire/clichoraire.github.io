@@ -16,10 +16,6 @@ go-godefroy-go/   copie du projet go-godefroy-go : le code et seulement les imag
 paper-run/        copie du projet PaperRun (Paper Run + Paper Loop, tel quel, aucun build ; version PR.VERSION dans js/data.js)
 duel-de-sorciers/ copie du projet DuelDeSorciers (tel quel, aucun build ; version DS.VERSION dans js/data.js)
 sosaria/          index.html = dist/sosaria.html du projet sosaria, + assets/ chargés à l'exécution
-banque/           la banque : tout l'or gagné dans les jeux (lu dans le navigateur), par personnage, dans un coffre-fort animé
-families/         atelier des familles (ajout/retrait de personnages via family-service) et fiches des membres
-                  (member.html : stats, or et partie sauvegardée de chaque jeu, lues dans le navigateur)
-family-service/   service Node de l'atelier, hébergé sur Render (voir family-service/README.md)
 deploy.sh         recopie la dernière version des jeux, commit, push
 .nojekyll         dit à GitHub Pages de servir les fichiers tels quels
 ```
